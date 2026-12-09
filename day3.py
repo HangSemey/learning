@@ -45,7 +45,7 @@ if logged_in == False:
     print("Account locked")
 
 """
-"""Excercise 5 : Failed Login Counter"""
+"""Excercise 5 : Failed Login Counter
 
 attempts = ["success", "failed", "failed", "failed", "failed", "failed", "failed"]
 
@@ -65,3 +65,5 @@ if longest >= 5:
     print("Brute force attempts detected")
 elif longest >= 3:
     print("Possible brute force attempts detected")
+
+"""
